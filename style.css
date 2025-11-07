@@ -1,0 +1,23 @@
+body {
+    background-color: #f0e4c1;
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    color: #333;
+}
+
+h1 {
+    color: #ff5733;
+    font-family: 'Times New Roman', serif;
+    margin-top: 30px;
+}
+
+img {
+    border: 3px solid #000000;
+    margin: 15px;
+    display: block;
+    box-shadow: #333 4px 4px 8px;
+}
+
+p {
+    margin-bottom: 25px;
+}
